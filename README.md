@@ -43,10 +43,3 @@ A Discord bot that automates faction/role assignment for **Praveshan 2026**, rep
    python main.py
    ```
 
-## Why this exists
-
-Praveshan 2026 previously relied on manually updating a Google Sheet to track faction assignments — slow, error-prone, and hard to scale. GateGuard automates the entire pipeline: form → assignment → Discord role, with no manual intervention needed.
-
-## License
-
-MIT
